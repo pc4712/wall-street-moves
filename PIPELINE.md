@@ -83,6 +83,14 @@ auto-publish on requires an explicit decision by the publication owner.
 | `articles/` | Published article pages (HTML). |
 | `sitemap.xml` | Updated on every publish. |
 
+## Article template (P1)
+
+The standard article scaffold is kept outside this repository: any file
+under `articles/` would be published by Cloudflare Pages, so the template
+must not live there. Canonical copy: `article-template-p1.html` in the
+Wall Street Moves goal workspace. Copy it to `articles/[slug].html` and
+replace every `[BRACKETED]` placeholder to start a new article.
+
 ## What the pipeline never does
 
 - Never publishes without human approval.
